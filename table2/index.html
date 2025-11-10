@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Website Login Page</title>
+  <style>
+    body {
+      box-shadow: inset;
+      margin: 10px;
+      padding: 10px;
+    }
+    
+  
+    .header {
+      display: flex;
+      
+      border: 1px solid rgb(202, 11, 11);
+    }
+    .header:hover{
+      background-color: greenyellow;
+    }
+     .header:hover {
+      color: rgb(54, 226, 11);            
+      font-size: 90px;       
+      cursor: pointer;       
+    }
+    
+    .title {
+      width: 80%;
+      text-align: center;
+      padding: 15px;
+     text-shadow: brown;
+     background-color: bisque;
+      
+    }
+    
+    .navbar {
+      display: flex;
+      
+      border: 1px solid rgba(214, 167, 11, 0.74);
+    }
+    
+    .navbar div {
+      flex: 1;
+      text-align: center;
+      padding: 10px;
+      border-right: 1px solid rgb(8, 10, 124);
+    }
+  
+    
+    .container {
+      display: flex;
+      border: 1px solid rgb(177, 23, 23);
+    }
+   
+    .sidebar {
+      width: 20%;
+      border-right: 1px solid black;
+      padding: 10px;
+    }
+    .sidebar p {
+      margin: 15px 0;
+    }
+    .content {
+      width: 80%;
+      padding: 20px;
+    }
+    .content:hover {
+      background-color: rgb(233, 206, 206);
+    }
+    
+    .form-container {
+      margin-top: 40px;
+    }
+    label {
+      display: inline-block;
+      width: 100px;
+      margin-bottom: 10px;
+    }
+    input[type="text"], input[type="password"] {
+      width: 200px;
+      padding: 5px;
+      border: 2px solid black;
+    }
+    .buttons {
+      margin-top: 20px;
+    }
+    .buttons input {
+      padding: 8px 15px;
+      margin-right: 10px;
+      font-weight: bold;
+      
+      cursor: pointer;
+    }
+    .submit {
+      color: red;
+      text-shadow: #f1f1f1;
+      background
+    }
+    .reset {
+      background: blue;
+      color: rgb(19, 166, 235);
+      text-shadow: blue;
+    }
+    .reset:hover {
+      background-color: black;
+      text-align: start;
+    }
+  </style>
+</head>
+<body>
+
+  
+  <div class="header">
+    <div><img src="download.png " width="100px" height="100px"></div>
+    
+    <div class="title">ABESIT</div>
+  </div>
+
+  
+  <div class="navbar">
+    <div>Home</div>
+    <div>Login</div>
+    <div>Registration</div>
+    <div>Catalogue</div>
+    <div>Cart</div>
+  </div>
+
+  
+  <div class="container">
+    <div class="sidebar">
+      <p style="border: 1px solid black;" >CSE</p>
+      <p>ECE</p>
+      <p>EEE</p>
+      <p>CIVIL</p>
+    </div>
+
+    
+   
+
+    
+    <div class="content">
+      <h3>Login Page</h3>
+      <div class="form-container">
+        <form>
+          <label>User Name:</label>
+          <input type="text" name="username"><br>
+          <label>Passwords:</label>
+          <input type="password" name="password"><br>
+
+          <div class="buttons">
+            <input type="submit" class="submit">
+            <input type="reset" value="Reset" class="reset">
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Catalogue</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      text-align: center;
+    }
+    th, td {
+      border: 1px solid black;
+      padding: 10px;
+      vertical-align: top;
+    }
+    th {
+      background-color: #968d15;
+      font-size: 18px;
+    }
+    td img.book-img {
+      width: 100px;
+      height: 130px;
+      display: block;
+      margin: auto;
+      border: 1px solid #000; /* Border for book images */
+      padding: 3px;
+      background: #fff;
+    }
+   
+    .book-info {
+      text-align: left;
+      font-size: 14px;
+      line-height: 1.4;
+    }
+   .cart-btn {
+      background: linear-gradient(45deg, #f9b42d, #f59e0b);
+      border: none;
+      color: #fff;
+      padding: 10px 18px;
+      font-size: 14px;
+      font-weight: bold;
+      border-radius: 25px;
+      cursor: pointer;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+      transition: all 0.3s ease;
+    }
+  </style>
+</head>
+<body>
+
+  <table>
+    <tr>
+      <th rowspan="2" style="background-color: azure;"><img src="download1.png" style="height:80px;"></th>
+      <th colspan="4"><b>ABESIT  </b><br> Book Catalogue </th>
+    </tr>
+    <tr >
+      <th>Login</th>
+      <th>Registration</th>
+      <th>Catalogue</th>
+      <th>Cart</th>
+    </tr>
+
+    
+    <tr>
+      <td>CSE</td>
+      <td><img src="cse.jpg" class="book-img" ></td>
+      <td class="book-info">
+        <b>Book:</b> CSE BOOK <br>
+        <b>Author:</b> Winston <br>
+        <b>Publication:</b> Wiely
+      </td>
+      <td>$40.5</td>
+      <td><button class="cart-btn">ADD TO CART</button></td>
+    </tr>
+
+    
+    <tr>
+      <td>ECE</td>
+      <td><img src="ece.jpg" class="book-img"></td>
+      <td class="book-info">
+        <b>Book:</b> BASCIS OF ELECTRICAL <br>
+        <b>Author:</b> S. Russel <br>
+        <b>Publication:</b> Prentice Hall
+      </td>
+      <td>$63</td>
+      <td><button class="cart-btn">ADD TO CART</button></td>
+    </tr>
+
+  
+    <tr>
+      <td>EEE</td>
+      <td><img src="eee.jpg" class="book-img"></td>
+      <td class="book-info">
+        <b>Book:</b> BASCIS OF ELECTRICAL <br>
+        <b>Author:</b> S. Russel <br>
+        <b>Publication:</b> oxford
+      </td>
+      <td>$63</td>
+      
+      <td><button class="cart-btn">ADD TO CART</button></td>
+    </tr>
+     <tr>
+      <td>CIVIL</td>
+      <td><img src="civil.jpg" class="book-img"></td>
+      <td class="book-info">
+        <b>Book:</b> BASCIS OF civil <br>
+        <b>Author:</b> S. Russel <br>
+        <b>Publication:</b> oxford
+      </td>
+      <td>$63</td>
+      
+      <td><button class="cart-btn">ADD TO CART</button></td>
+    </tr>
+
+
+    </tr>
+  </table>
+
+</body>
+</html>

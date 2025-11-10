@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Registration</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* simple table form layout styling (extra on top of styles.css) */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    td {
+      padding: 8px;
+      vertical-align: top;
+    }
+    td.label {
+      width: 35%;
+      font-weight: 600;
+    }
+    td.input {
+      width: 65%;
+    }
+  </style>
+</head>
+
+<body>
+  
+  <main class="card" aria-labelledby="title">
+       <div class="form-header">
+    <img src="abesit55.jpg" alt="ABESIT Logo" class="form-logo">
+    <h2 id="title">Registration Form</h2>
+  </div>
+
+
+    <form id="registrationForm" novalidate>
+      <table>
+        <tr>
+          <td class="label"><label for="name">Full Name:</label></td>
+          <td class="input">
+            <input id="name" name="name" required placeholder="">
+            <div id="nameError" class="err" aria-live="polite"></div>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="label"><label for="email">Email:</label></td>
+          <td class="input">
+            <input id="email" name="email" type="email" required placeholder="">
+            <div id="emailError" class="err" aria-live="polite"></div>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="label"><label for="phone">Phone (10 digits):</label></td>
+          <td class="input">
+            <input id="phone" name="phone" inputmode="numeric" required placeholder="" maxlength="10">
+            <div id="phoneError" class="err" aria-live="polite"></div>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="label"><label for="address">Address:</label></td>
+          <td class="input">
+            <textarea id="address" name="address" rows="2" required placeholder=""></textarea>
+            <div id="addressError" class="err" aria-live="polite"></div>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="label"><label for="password">Password:</label></td>
+          <td class="input">
+            <input id="password" name="password" type="password" required placeholder="">
+            <div id="passwordError" class="err" aria-live="polite"></div>
+          </td>
+        </tr>
+
+        <tr>
+          <td class="label"><label for="confirmPassword">Confirm Password:</label></td>
+          <td class="input">
+            <input id="confirmPassword" name="confirmPassword" type="password" required placeholder="">
+            <div id="confirmPasswordError" class="err" aria-live="polite"></div>
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="2" style="text-align:center;">
+            <button type="submit" id="submitBtn">Register</button>
+            <div id="successMessage" class="success" role="status" aria-live="polite">
+              Registration successful (demo).
+            </div>
+          </td>
+        </tr>
+      </table>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
